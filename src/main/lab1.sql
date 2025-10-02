@@ -42,3 +42,5 @@
 -- Note: There should not be a wild card (*) in your statement. You will need to specify the columns in your statement
 -- by writing columns in the format table.column (for instance, student.class_title), because the column names may be
 -- ambiguous between class and student; this is necessary for the tests to parse your resultset.
+
+SELECT student.id, student.student_name FROM class INNER JOIN student ON class.class_title = student.class_title WHERE class.teacher_name = 'Ms. Lovelace';
